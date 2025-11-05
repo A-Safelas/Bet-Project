@@ -1,0 +1,26 @@
+------------------Results-------------------
+####################################
+Customer name: Ethan Parker
+Customer money paid: 110
+Customer gains: 207.0
+####################################
+Customer name: Madison Clark
+Customer money paid: 104
+Customer gains: 69.0
+####################################
+Customer name: Olivia Davis
+Customer money paid: 1100
+Customer gains: 0.0
+####################################
+Customer name: Jackson Lewis
+Customer money paid: 1200
+Customer gains: 0.0
+####################################
+Customer name: Noah Carter
+Customer money paid: 3000
+Customer gains: 0.0
+####################################
+Customer name: Sophia Turner
+Customer money paid: 3058
+Customer gains: 2320.0
+--------------End-of-Results----------------
